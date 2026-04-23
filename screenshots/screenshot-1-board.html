@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Screenshot 1 — Board Overview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  .col-tasks { max-height: 660px; overflow: hidden; }
+  * { animation: none !important; }
+</style>
+</head>
+<body>
+
+<header id="app-header">
+  <div class="header-left">
+    <div id="logo-wrap">
+      <label id="logo-upload-label" style="background:linear-gradient(135deg,#3B82F6,#8B5CF6)">
+        <span id="logo-placeholder">❄️</span>
+      </label>
+      <div id="company-name-wrap">
+        <span class="company-name">Arctic Cold Storage</span>
+      </div>
+    </div>
+  </div>
+  <div class="header-center">
+    <div id="board-tabs">
+      <button class="board-tab active">Morning Shift</button>
+      <button class="board-tab">Night Shift</button>
+      <button class="board-tab">Maintenance</button>
+    </div>
+    <button class="btn-icon">+</button>
+  </div>
+  <div class="header-right">
+    <div id="current-user-wrap">
+      <span class="user-dot" style="background:#3B82F6"></span>
+      <span id="current-user-name">Jed</span>
+      <span class="chevron">▾</span>
+    </div>
+    <button class="btn-icon">⚙</button>
+  </div>
+</header>
+
+<main id="board-area">
+  <div id="board-columns">
+
+    <!-- TO DO -->
+    <div class="column">
+      <div class="col-header">
+        <span class="col-icon">📋</span>
+        <span class="col-title">To Do</span>
+        <span class="col-count">4</span>
+        <button class="col-menu-btn">⋯</button>
+      </div>
+      <div class="col-tasks">
+
+        <div class="task-card pri-urgent">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">🔥</span>
+              <span class="task-title">Freezer Unit #3 Alarm</span>
+              <span class="task-unit">#0042</span>
+              <span class="notes-badge has-unread">📝 2</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#EF4444">Safety</span>
+              <span class="task-due due-today">🔴 Today</span>
+              <span class="task-alarm">🔔</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#10B981"></span>Beth</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Check compressor fault code and log temp readings</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-card pri-high">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">📦</span>
+              <span class="task-title">Restock Cold Bay A</span>
+              <span class="task-unit">#0118</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#3B82F6">Inventory</span>
+              <span class="task-due">📅 Mar 14</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#F97316"></span>Mike</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Pallets 4–8 need rotation per FIFO protocol</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-card pri-med">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">🔧</span>
+              <span class="task-title">Forklift Oil Check</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#8B5CF6">Maintenance</span>
+              <span class="task-due">📅 Mar 15</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#3B82F6"></span>Jed</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Monthly inspection — units FL-02, FL-04, FL-07</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-card pri-low">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">📋</span>
+              <span class="task-title">Update Intake Log</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-user"><span class="task-user-dot" style="background:#10B981"></span>Beth</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Log entries from Tuesday night unloading</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="col-add-btn"><span>＋</span> Add Task</button>
+    </div>
+
+    <!-- IN PROGRESS -->
+    <div class="column">
+      <div class="col-header">
+        <span class="col-icon">🔧</span>
+        <span class="col-title">In Progress</span>
+        <span class="col-count">3</span>
+        <button class="col-menu-btn">⋯</button>
+      </div>
+      <div class="col-tasks">
+
+        <div class="task-card pri-urgent">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">🚪</span>
+              <span class="task-title">Dock Door Seal Repair</span>
+              <span class="task-unit">#0203</span>
+              <span class="notes-badge has-unread">📝 3</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#8B5CF6">Maintenance</span>
+              <span class="task-due overdue">⚠️ Mar 10</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#F97316"></span>Mike</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Cold air leaking at dock 3 — seal replacement needed</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-card pri-high">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">🌡️</span>
+              <span class="task-title">Temp Sensor Calibration</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#EF4444">Safety</span>
+              <span class="task-due">📅 Mar 13</span>
+              <span class="task-alarm">🔔</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#3B82F6"></span>Jed</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Recalibrate zones B and C — drift detected on last audit</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-card pri-med">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">📊</span>
+              <span class="task-title">Monthly Inventory Count</span>
+              <span class="task-unit">#0099</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-due">📅 Mar 16</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#10B981"></span>Beth</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">West wing aisles 1–12, count and reconcile SKUs</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="col-add-btn"><span>＋</span> Add Task</button>
+    </div>
+
+    <!-- DONE -->
+    <div class="column">
+      <div class="col-header">
+        <span class="col-icon">✅</span>
+        <span class="col-title">Done</span>
+        <span class="col-count">2</span>
+        <button class="col-menu-btn">⋯</button>
+      </div>
+      <div class="col-tasks">
+
+        <div class="task-card pri-low">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">✅</span>
+              <span class="task-title">Safety Inspection Sign-off</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#EF4444">Safety</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#3B82F6"></span>Jed</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">All zones cleared — documentation filed in drive</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-card pri-whenever">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">📋</span>
+              <span class="task-title">March Schedule Posted</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-user"><span class="task-user-dot" style="background:#10B981"></span>Beth</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Available on the staff board and shared drive</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="col-add-btn"><span>＋</span> Add Task</button>
+    </div>
+
+    <!-- ON HOLD -->
+    <div class="column">
+      <div class="col-header">
+        <span class="col-icon">⏸️</span>
+        <span class="col-title">On Hold</span>
+        <span class="col-count">2</span>
+        <button class="col-menu-btn">⋯</button>
+      </div>
+      <div class="col-tasks">
+
+        <div class="task-card pri-high">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">⚙️</span>
+              <span class="task-title">Conveyor Belt Maintenance</span>
+              <span class="notes-badge">📝 2</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#8B5CF6">Maintenance</span>
+              <span class="task-due">📅 Mar 20</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#F97316"></span>Mike</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Awaiting replacement belt from supplier — ETA next week</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-card pri-med">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">🗂️</span>
+              <span class="task-title">Zone F Reorganization</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#3B82F6">Inventory</span>
+              <span class="task-due">📅 Mar 22</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#3B82F6"></span>Jed</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Pending floor plan approval from operations manager</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="col-add-btn"><span>＋</span> Add Task</button>
+    </div>
+
+  </div>
+</main>
+</body>
+</html>

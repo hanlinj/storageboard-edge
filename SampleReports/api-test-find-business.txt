@@ -1,0 +1,132 @@
+{
+  "status": "OK",
+  "request_id": "07eb62c0-9309-47c7-94de-cdb0cf748899",
+  "parameters": {
+    "query": "MakeSimple Marketing Hayden Id",
+    "language": "en",
+    "region": "us",
+    "lat": 37.09024,
+    "lng": -95.712891,
+    "zoom": 13,
+    "limit": 20,
+    "offset": 0,
+    "extract_emails_and_contacts": false
+  },
+  "data": [
+    {
+      "business_id": "0x434af45fc99f24cf:0x41cf29f7c5b03fdf",
+      "google_id": "0x434af45fc99f24cf:0x41cf29f7c5b03fdf",
+      "place_id": "ChIJzySfyV_0SkMR3z-wxfcpz0E",
+      "google_mid": "/g/11l2d6cmzc",
+      "phone_number": "+12083302083",
+      "name": "MakeSimple Marketing",
+      "latitude": 47.950683399999996,
+      "longitude": -117.071489,
+      "full_address": null,
+      "review_count": 4,
+      "rating": 5,
+      "timezone": "America/Los_Angeles",
+      "opening_status": "Closed · Opens 9 AM Mon",
+      "working_hours": {
+        "Sunday": [
+          "Closed"
+        ],
+        "Monday": [
+          "9 AM–5 PM"
+        ],
+        "Tuesday": [
+          "9 AM–5 PM"
+        ],
+        "Wednesday": [
+          "9 AM–5 PM"
+        ],
+        "Thursday": [
+          "9 AM–5 PM"
+        ],
+        "Friday": [
+          "9 AM–12 PM"
+        ],
+        "Saturday": [
+          "Closed"
+        ]
+      },
+      "website": "https://makesimplemarketing.com",
+      "tld": "makesimplemarketing.com",
+      "verified": true,
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x434af45fc99f24cf:0x41cf29f7c5b03fdf",
+      "cid": "4742055076794744799",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJzySfyV_0SkMR3z-wxfcpz0E&authuser=0",
+      "owner_id": "105134392178326106133",
+      "owner_link": "https://maps.google.com/maps/contrib/105134392178326106133",
+      "owner_name": "MakeSimple Marketing",
+      "booking_link": null,
+      "reservations_link": null,
+      "business_status": "OPEN",
+      "type": "Website designer",
+      "subtypes": [
+        "Website designer",
+        "Service establishment",
+        "Internet marketing service",
+        "Marketing agency"
+      ],
+      "subtype_gcids": [
+        "website_designer",
+        "advertising",
+        "advertising_service",
+        "business_related",
+        "business_service",
+        "company",
+        "computers",
+        "design",
+        "design_services",
+        "digital_media",
+        "e_commerce",
+        "electronics",
+        "establishment",
+        "establishment_service",
+        "home_electronics",
+        "internet",
+        "internet_marketing_service",
+        "marketing",
+        "marketing_agency",
+        "media",
+        "professional_services",
+        "public_api_establishment",
+        "services",
+        "services_companies",
+        "web_hosting_service"
+      ],
+      "photos_sample": [
+        {
+          "photo_id": "CIHM0ogKEICAgICv4o6p8gE",
+          "photo_url": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerftwQs5MtrsxPi9nl9K73GFDjti8AfRqKebovBhDocK8ix_dmJonTki4apN1URwS7pJExuHcRls1bgGDUIB4u1aQ-ehhNBd-EMRchFidP8owmJw6cT0trrLHjF8qi-I7ZibJcOkA",
+          "photo_url_large": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerftwQs5MtrsxPi9nl9K73GFDjti8AfRqKebovBhDocK8ix_dmJonTki4apN1URwS7pJExuHcRls1bgGDUIB4u1aQ-ehhNBd-EMRchFidP8owmJw6cT0trrLHjF8qi-I7ZibJcOkA=w512-h512-k-no",
+          "video_thumbnail_url": null,
+          "latitude": null,
+          "longitude": null,
+          "type": "photo",
+          "photo_datetime_utc": "2025-01-09T00:00:00.000Z",
+          "photo_timestamp": 1736380800
+        }
+      ],
+      "reviews_per_rating": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 4
+      },
+      "photo_count": 1,
+      "about": null,
+      "address": null,
+      "order_link": null,
+      "price_level": null,
+      "district": null,
+      "street_address": null,
+      "city": null,
+      "zipcode": null,
+      "state": null,
+      "country": null
+    }
+  ]
+}

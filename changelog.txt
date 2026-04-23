@@ -1,0 +1,80 @@
+─────────────────────────────────────────
+  STORAGE KANBAN — CHANGELOG
+─────────────────────────────────────────
+
+VERSION 1.4
+───────────
+• Column reordering — drag and drop columns into any order directly from the
+  Settings panel using the new drag handle (⠿) next to each column name.
+  Changes take effect on the board immediately.
+
+
+VERSION 1.3
+───────────
+• Visual fix — company logos now display correctly without an unwanted color
+  overlay behind the image.
+
+
+VERSION 1.2
+───────────
+• Task Log — every completed or deleted task is now saved to a searchable
+  history log. Access it from the header (🗂). Filter by All, Completed, or
+  Deleted, review the full task snapshot, and remove individual entries or
+  clear the log entirely.
+
+• Complete Task — tasks can now be marked as completed (✅) from the expanded
+  task view. Completed tasks are recorded in the log for shift handoff reference
+  rather than simply disappearing.
+
+• Export & Import — back up your entire board to a dated JSON file at any time
+  from Settings. Restore it on the same device or share it with another crew
+  member to pick up exactly where you left off.
+
+• Drag-to-reorder within columns — tasks can now be dragged up and down within
+  the same column to set your own priority order. A live drop indicator shows
+  exactly where the card will land.
+
+• Opens as your New Tab — the board now replaces Chrome's new tab page so your
+  team's tasks are front and center every time a new tab is opened.
+
+
+VERSION 1.0
+───────────
+Initial release.
+
+• Multiple boards — create separate boards for different shifts, departments,
+  or workflows and switch between them instantly.
+
+• Customizable columns — up to five columns per board, each with its own name
+  and emoji icon (e.g. 👇 To Do, 🔥 Urgent, ✅ Done).
+
+• Task cards — every task shows its icon, title, unit number, tag, due date,
+  assigned team member, and the first line of the description at a glance.
+  Expand any card to see the full details.
+
+• Priority color coding — a color-coded left border instantly signals urgency:
+  red for Urgent, orange for High, yellow for Med, green for Low, grey for
+  Whenever.
+
+• Rich description editor — tasks support bold, italic, underline, and
+  interactive checklists. Check off items directly on the board; completed
+  items strike through automatically.
+
+• Notes & handoff — leave timestamped notes on any task for the next shift.
+  A pulsing red badge flags tasks with unread notes so nothing is missed.
+
+• Due dates & reminders — set a due date on any task and enable an alarm to
+  receive a native Chrome notification at 9:00 AM on the due date.
+
+• Drag and drop — move tasks between columns by dragging and dropping.
+
+• Team setup — add team members with custom colors, create tags, choose task
+  and column icons in Settings.
+
+• Company branding — upload your logo and set your company name in the header.
+
+• Light & dark mode — switch themes in Settings.
+
+• All data stays on your device — nothing is sent to any server.
+
+─────────────────────────────────────────

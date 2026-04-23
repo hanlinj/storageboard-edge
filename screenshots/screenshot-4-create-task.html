@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Screenshot 4 — Create Task</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  .col-tasks { max-height: 660px; overflow: hidden; }
+  * { animation: none !important; }
+  /* Slightly dim the background to simulate overlay */
+  #board-area { filter: brightness(0.92); }
+</style>
+</head>
+<body>
+
+<header id="app-header">
+  <div class="header-left">
+    <div id="logo-wrap">
+      <label id="logo-upload-label" style="background:linear-gradient(135deg,#3B82F6,#8B5CF6)">
+        <span id="logo-placeholder">❄️</span>
+      </label>
+      <div id="company-name-wrap">
+        <span class="company-name">Arctic Cold Storage</span>
+      </div>
+    </div>
+  </div>
+  <div class="header-center">
+    <div id="board-tabs">
+      <button class="board-tab active">Morning Shift</button>
+      <button class="board-tab">Night Shift</button>
+      <button class="board-tab">Maintenance</button>
+    </div>
+    <button class="btn-icon">+</button>
+  </div>
+  <div class="header-right">
+    <div id="current-user-wrap">
+      <span class="user-dot" style="background:#3B82F6"></span>
+      <span id="current-user-name">Jed</span>
+      <span class="chevron">▾</span>
+    </div>
+    <button class="btn-icon">⚙</button>
+  </div>
+</header>
+
+<main id="board-area">
+  <div id="board-columns">
+    <div class="column">
+      <div class="col-header">
+        <span class="col-icon">📋</span>
+        <span class="col-title">To Do</span>
+        <span class="col-count">4</span>
+        <button class="col-menu-btn">⋯</button>
+      </div>
+      <div class="col-tasks">
+        <div class="task-card pri-urgent">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">🔥</span>
+              <span class="task-title">Freezer Unit #3 Alarm</span>
+              <span class="task-unit">#0042</span>
+              <span class="notes-badge has-unread">📝 2</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#EF4444">Safety</span>
+              <span class="task-due due-today">🔴 Today</span>
+              <span class="task-alarm">🔔</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#10B981"></span>Beth</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Check compressor fault code and log temp readings</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+        <div class="task-card pri-high">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">📦</span>
+              <span class="task-title">Restock Cold Bay A</span>
+              <span class="task-unit">#0118</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#3B82F6">Inventory</span>
+              <span class="task-due">📅 Mar 14</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#F97316"></span>Mike</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Pallets 4–8 need rotation per FIFO protocol</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="col-add-btn"><span>＋</span> Add Task</button>
+    </div>
+    <div class="column">
+      <div class="col-header">
+        <span class="col-icon">🔧</span>
+        <span class="col-title">In Progress</span>
+        <span class="col-count">3</span>
+        <button class="col-menu-btn">⋯</button>
+      </div>
+      <div class="col-tasks">
+        <div class="task-card pri-urgent">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">🚪</span>
+              <span class="task-title">Dock Door Seal Repair</span>
+              <span class="task-unit">#0203</span>
+              <span class="notes-badge has-unread">📝 3</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#8B5CF6">Maintenance</span>
+              <span class="task-due overdue">⚠️ Mar 10</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#F97316"></span>Mike</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Cold air leaking at dock 3 — seal replacement needed</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="col-add-btn"><span>＋</span> Add Task</button>
+    </div>
+    <div class="column">
+      <div class="col-header">
+        <span class="col-icon">✅</span>
+        <span class="col-title">Done</span>
+        <span class="col-count">2</span>
+        <button class="col-menu-btn">⋯</button>
+      </div>
+      <div class="col-tasks">
+        <div class="task-card pri-low">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">✅</span>
+              <span class="task-title">Safety Inspection Sign-off</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#EF4444">Safety</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#3B82F6"></span>Jed</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">All zones cleared — documentation filed</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="col-add-btn"><span>＋</span> Add Task</button>
+    </div>
+    <div class="column">
+      <div class="col-header">
+        <span class="col-icon">⏸️</span>
+        <span class="col-title">On Hold</span>
+        <span class="col-count">2</span>
+        <button class="col-menu-btn">⋯</button>
+      </div>
+      <div class="col-tasks">
+        <div class="task-card pri-high">
+          <div class="task-main">
+            <div class="task-line1">
+              <span class="task-icon">⚙️</span>
+              <span class="task-title">Conveyor Belt Maintenance</span>
+              <span class="notes-badge">📝 2</span>
+            </div>
+            <div class="task-line2">
+              <span class="task-tag" style="background:#8B5CF6">Maintenance</span>
+              <span class="task-due">📅 Mar 20</span>
+              <span class="task-user"><span class="task-user-dot" style="background:#F97316"></span>Mike</span>
+            </div>
+            <div class="task-line3">
+              <span class="task-preview">Awaiting replacement belt from supplier</span>
+              <button class="task-expand-btn">▼</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="col-add-btn"><span>＋</span> Add Task</button>
+    </div>
+  </div>
+</main>
+
+<!-- OVERLAY -->
+<div class="overlay" style="display:block"></div>
+
+<!-- CREATE TASK MODAL -->
+<div class="modal" style="display:flex; top:50%; left:50%; transform:translate(-50%,-50%); max-height:720px; width:540px;">
+  <div class="modal-header">
+    <h2>Create Task</h2>
+    <button class="btn-close">✕</button>
+  </div>
+  <div class="modal-body" style="overflow-y:auto">
+
+    <!-- Icon row -->
+    <div class="form-row">
+      <label class="form-label">Icon</label>
+      <div class="icon-picker">
+        <div class="icon-opt">📋</div>
+        <div class="icon-opt">🔧</div>
+        <div class="icon-opt">📦</div>
+        <div class="icon-opt selected">🌡️</div>
+        <div class="icon-opt">⚠️</div>
+        <div class="icon-opt">🔥</div>
+        <div class="icon-opt">✅</div>
+        <div class="icon-opt">📊</div>
+        <div class="icon-opt">🚪</div>
+        <div class="icon-opt">⚙️</div>
+      </div>
+    </div>
+
+    <!-- Title -->
+    <div class="form-row">
+      <label class="form-label">Title</label>
+      <input type="text" value="Cold Zone B Temperature Check" style="background:#fff">
+    </div>
+
+    <!-- Priority -->
+    <div class="form-row">
+      <label class="form-label">Priority</label>
+      <div class="priority-picker">
+        <div class="priority-opt pri-urgent" style="--pri:#EF4444"><span class="priority-dot"></span>Urgent</div>
+        <div class="priority-opt pri-high selected" style="--pri:#F97316"><span class="priority-dot"></span>High</div>
+        <div class="priority-opt pri-med" style="--pri:#EAB308"><span class="priority-dot"></span>Medium</div>
+        <div class="priority-opt pri-low" style="--pri:#22C55E"><span class="priority-dot"></span>Low</div>
+        <div class="priority-opt pri-whenever" style="--pri:#94A3B8"><span class="priority-dot"></span>Whenever</div>
+      </div>
+    </div>
+
+    <!-- Unit + Tag -->
+    <div class="form-row-split">
+      <div>
+        <label class="form-label">Unit Number</label>
+        <input type="text" value="#0217" style="background:#fff">
+      </div>
+      <div>
+        <label class="form-label">Tag</label>
+        <select style="background:#fff">
+          <option>Safety</option>
+          <option selected>Safety</option>
+          <option>Maintenance</option>
+          <option>Inventory</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Due Date + Alarm -->
+    <div class="form-row-split">
+      <div>
+        <label class="form-label">Due Date</label>
+        <input type="text" value="2026-03-13" style="background:#fff">
+      </div>
+      <div>
+        <label class="form-label">Alarm</label>
+        <div class="toggle-row" style="padding:9px 0 0">
+          <span class="toggle-label">Notify at 9:00 AM on due date</span>
+          <label class="toggle">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Description -->
+    <div class="form-row">
+      <label class="form-label">Description</label>
+      <div class="editor-wrap">
+        <div class="editor-toolbar">
+          <button class="editor-btn"><b>B</b></button>
+          <button class="editor-btn"><i>I</i></button>
+          <button class="editor-btn"><u>U</u></button>
+          <button class="editor-btn">• List</button>
+          <button class="editor-btn">☑ Checklist</button>
+        </div>
+        <div class="editor-content">
+          <p><strong>Verify zone B temperature sensors</strong> are reading within acceptable range (−18°C ± 2°C).</p>
+        </div>
+      </div>
+      <div class="checklist-builder" style="margin-top:8px">
+        <div class="checklist-item-row">
+          <input type="text" value="Check sensor readout on panel B-3" style="background:#fff;flex:1">
+          <button class="btn-remove-chk">×</button>
+        </div>
+        <div class="checklist-item-row">
+          <input type="text" value="Cross-reference with handheld thermometer" style="background:#fff;flex:1">
+          <button class="btn-remove-chk">×</button>
+        </div>
+        <button class="btn-add-chk">＋ Add checklist item</button>
+      </div>
+    </div>
+
+    <!-- Assign User -->
+    <div class="form-row">
+      <label class="form-label">Assigned To</label>
+      <select style="background:#fff">
+        <option>Jed</option>
+        <option selected>Jed</option>
+        <option>Beth</option>
+        <option>Mike</option>
+      </select>
+    </div>
+
+  </div>
+  <div class="modal-footer">
+    <button class="btn btn-ghost">Cancel</button>
+    <button class="btn btn-primary">Create Task</button>
+  </div>
+</div>
+
+</body>
+</html>

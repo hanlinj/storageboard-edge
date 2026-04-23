@@ -1,0 +1,9 @@
+# Claude
+.claude
+.planning
+
+# Windows scripts
+*.ps1
+
+# Zip files
+*.zip

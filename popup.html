@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storage KanBan</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      width: 240px;
+      padding: 20px;
+      background: #0F172A;
+      color: #F8FAFC;
+    }
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+    .brand { font-size: 14px; font-weight: 600; line-height: 1.2; }
+    .brand span { display: block; font-size: 11px; font-weight: 400; color: #94A3B8; }
+    .open-btn {
+      width: 100%;
+      padding: 11px 16px;
+      background: linear-gradient(135deg, #3B82F6, #6366F1);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      transition: opacity 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .open-btn:hover { opacity: 0.9; }
+    .open-btn:active { opacity: 0.8; }
+  </style>
+</head>
+<body>
+  <div class="logo-area">
+    <div class="logo-icon">📋</div>
+    <div class="brand">
+      Storage KanBan
+      <span>Task Board</span>
+    </div>
+  </div>
+  <button class="open-btn" id="open-btn">
+    <span>📋</span> Open Board
+  </button>
+  <script src="js/popup.js"></script>
+</body>
+</html>

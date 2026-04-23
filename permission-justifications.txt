@@ -1,0 +1,8 @@
+STORAGE
+The storage permission is used to save all Kanban board data locally on the user's device via chrome.storage.local. This includes boards, columns, tasks, task descriptions, checklists, notes, user profiles, tags, and app settings such as company name, logo, and theme preference. No data is transmitted to any external server. Storage is essential for the extension to persist team task data between browser sessions.
+
+ALARMS
+The alarms permission is used to schedule due-date reminders for tasks. When a user enables the alarm toggle on a task that has a due date, the extension creates a chrome.alarm set to fire at 9:00 AM on that date. This alarm triggers the background service worker to display a notification reminding the user the task is due. Alarms are created only when explicitly enabled by the user on a per-task basis.
+
+NOTIFICATIONS
+The notifications permission is used to display a native browser notification when a task alarm fires. The notification shows the task title and a message indicating the task is due. Notifications are only shown in response to a user-scheduled alarm and are never used for unsolicited messaging, advertising, or any purpose other than the task reminder the user explicitly set.

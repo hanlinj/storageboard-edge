@@ -1,0 +1,7 @@
+Storage KanBan is a team Kanban board built for shift workers who need to hand off tasks between crews without losing critical information.
+
+Create multiple boards for different shifts or workflows, each with up to five fully customizable columns. Add tasks with a title, priority level, unit number, tag, due date, and assigned team member. Color-coded priority borders — from Urgent red to low-priority green — let your crew instantly see what needs attention first.
+
+Expand any task to view a rich description, work through an interactive checklist, and read timestamped notes left by previous shifts. A pulsing red badge flags tasks with unread notes so nothing gets missed during handoff. Enable an alarm on any task and receive a native reminder notification at 9:00 AM on the due date.
+
+Customize users, tags, icons, and colors in Settings. Supports light and dark mode. All data is stored locally on your device — nothing is sent to any server.

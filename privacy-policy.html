@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Storage KanBan — Privacy Policy</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 680px; margin: 60px auto; padding: 0 24px;
+         color: #1f2937; line-height: 1.8; }
+  h1 { font-size: 1.8rem; margin-bottom: 4px; }
+  .date { color: #6b7280; font-size: 0.9rem; margin-bottom: 40px; }
+  h2 { font-size: 1.1rem; margin-top: 32px; margin-bottom: 8px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 20px; }
+  a { color: #3b82f6; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — Storage KanBan</h1>
+<p class="date">Effective date: March 12, 2026</p>
+
+<h2>Overview</h2>
+<p>
+  Storage KanBan is a Chrome browser extension designed for shift-worker team communication.
+  We are committed to protecting your privacy. This policy explains what data the extension
+  accesses and how it is handled.
+</p>
+
+<h2>Data We Collect</h2>
+<p>Storage KanBan does <strong>not</strong> collect, transmit, or share any personal data.
+All data entered into the extension is stored exclusively on your local device.</p>
+
+<h2>Data Storage</h2>
+<p>The extension stores the following data <strong>locally on your device only</strong>:</p>
+<ul>
+  <li><strong>Kanban board data</strong> (boards, columns, tasks, notes) — stored in
+      <code>chrome.storage.local</code>, accessible only to this extension on this device.</li>
+  <li><strong>Current user selection and viewed-note timestamps</strong> — stored in
+      <code>localStorage</code> for the extension's tab, accessible only on this device.</li>
+  <li><strong>Uploaded logo images</strong> — stored as base64 in
+      <code>chrome.storage.local</code>, never transmitted externally.</li>
+</ul>
+
+<h2>Permissions Used</h2>
+<ul>
+  <li><strong>storage</strong> — to save board and task data locally.</li>
+  <li><strong>alarms</strong> — to schedule due-date reminder notifications.</li>
+  <li><strong>notifications</strong> — to display task due-date alerts via Chrome.</li>
+</ul>
+<p>No permission is used to access browsing history, tab contents, websites, or any data
+outside the extension itself.</p>
+
+<h2>Third Parties</h2>
+<p>Storage KanBan does not use any third-party analytics, advertising, or tracking services.
+No data is ever sent to any external server.</p>
+
+<h2>Data Deletion</h2>
+<p>You can delete all extension data at any time by removing the extension from Chrome, or by
+using the browser's "Clear extension storage" option in Chrome's developer tools.</p>
+
+<h2>Changes to This Policy</h2>
+<p>If this policy changes, the updated version will be posted at this URL with a revised
+effective date.</p>
+
+<h2>Contact</h2>
+<p>If you have questions about this privacy policy, please open an issue on the extension's
+support page in the Chrome Web Store.</p>
+
+</body>
+</html>

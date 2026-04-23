@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storage KanBan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="app-header">
+    <div class="header-left">
+      <div id="logo-wrap">
+        <label id="logo-upload-label" title="Click to upload logo">
+          <img id="company-logo" src="" alt="" style="display:none">
+          <span id="logo-placeholder">📋</span>
+          <input type="file" id="logo-input" accept="image/*" style="display:none">
+        </label>
+        <div id="company-name-wrap">
+          <span id="company-name-display" class="company-name">Storage KanBan</span>
+          <input id="company-name-input" class="company-name-edit" type="text" value="Storage KanBan" style="display:none">
+        </div>
+      </div>
+    </div>
+    <div class="header-center">
+      <div id="board-tabs"></div>
+      <button class="btn-icon" id="add-board-btn" title="Add board">+</button>
+    </div>
+    <div class="header-right">
+      <div id="current-user-wrap" title="Switch active user">
+        <span id="current-user-dot" class="user-dot"></span>
+        <span id="current-user-name">Select User</span>
+        <span class="chevron">▾</span>
+        <div id="user-dropdown" class="dropdown hidden"></div>
+      </div>
+      <div id="report-drop-zone" class="report-drop-zone" title="Drop Daily Available Report Excel file here">
+        <span class="report-drop-icon">📊</span>
+        <span class="report-drop-label">Drop Availability Report Here</span>
+      </div>
+      <div id="audit-drop-zone" class="report-drop-zone" title="Drop Daily Audit Report Excel file here">
+        <span class="report-drop-icon">📋</span>
+        <span class="report-drop-label">Drop Audit Report Here</span>
+      </div>
+      <div class="gbp-btn-wrap" title="Google Business Profile">
+        <button class="btn-icon" id="gbp-btn">⭐</button>
+        <span class="gbp-badge hidden" id="gbp-badge"></span>
+      </div>
+      <button class="btn-icon" id="log-btn" title="Task Log">🗂</button>
+      <button class="btn-icon" id="settings-btn" title="Settings">⚙</button>
+    </div>
+  </header>
+
+  <!-- MAIN BOARD -->
+  <main id="board-area">
+    <div id="search-bar-wrap">
+      <form id="google-search-form" autocomplete="off">
+        <div class="search-bar">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="google-search-input" placeholder="Search Google…" spellcheck="false">
+          <button type="submit" class="search-submit-btn">Search</button>
+        </div>
+      </form>
+    </div>
+    <div id="board-columns"></div>
+  </main>
+
+  <!-- SETTINGS PANEL -->
+  <div id="settings-overlay" class="overlay hidden"></div>
+  <aside id="settings-panel" class="panel hidden">
+    <div class="panel-header">
+      <h2>Settings</h2>
+      <button class="btn-close" id="settings-close">✕</button>
+    </div>
+    <div class="panel-body" id="settings-body"></div>
+  </aside>
+
+  <!-- LOG PANEL -->
+  <div id="log-overlay" class="overlay hidden"></div>
+  <aside id="log-panel" class="panel hidden">
+    <div class="panel-header">
+      <h2>Task Log</h2>
+      <button class="btn-close" id="log-close">✕</button>
+    </div>
+    <div class="log-toolbar" id="log-toolbar"></div>
+    <div class="panel-body" id="log-body"></div>
+  </aside>
+
+  <!-- TASK MODAL -->
+  <div id="task-modal-overlay" class="overlay hidden"></div>
+  <div id="task-modal" class="modal hidden">
+    <div class="modal-header">
+      <h2 id="modal-title">Create Task</h2>
+      <button class="btn-close" id="modal-close">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+
+  <!-- PRO GATE DIALOG -->
+  <div id="pro-gate-overlay" class="overlay hidden"></div>
+  <div id="pro-gate-dialog" class="pro-gate-dialog hidden">
+    <div class="pro-gate-icon">🔑</div>
+    <p class="pro-gate-message" id="pro-gate-message"></p>
+    <p class="pro-gate-price">⚡ Get Pro — $5 for life</p>
+    <div class="pro-gate-actions">
+      <a id="pro-gate-upgrade" href="#" target="_blank" class="btn-upgrade">Upgrade to Pro</a>
+      <button id="pro-gate-later" class="btn-later">Maybe later</button>
+    </div>
+  </div>
+
+  <!-- CONFIRM DIALOG -->
+  <div id="confirm-overlay" class="overlay hidden"></div>
+  <div id="confirm-dialog" class="confirm-dialog hidden">
+    <p id="confirm-message">Are you sure?</p>
+    <div class="confirm-actions">
+      <button class="btn btn-danger" id="confirm-yes">Delete</button>
+      <button class="btn btn-ghost" id="confirm-no">Cancel</button>
+    </div>
+  </div>
+
+  <!-- FIND BUSINESS MODAL -->
+  <div id="find-biz-overlay" class="overlay hidden"></div>
+  <div id="find-biz-modal" class="modal hidden" style="width:600px">
+    <div class="modal-header">
+      <h2>🔍 Find Your Business</h2>
+      <button class="btn-close" id="find-biz-close">✕</button>
+    </div>
+    <div class="modal-body" id="find-biz-body"></div>
+  </div>
+
+  <!-- GBP PANEL -->
+  <div id="gbp-overlay" class="overlay hidden"></div>
+  <aside id="gbp-panel" class="panel hidden">
+    <div class="panel-header">
+      <h2>⭐ Business Profile</h2>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button class="btn-icon" id="gbp-refresh-btn" title="Refresh data" style="font-size:14px">↻</button>
+        <button class="btn-close" id="gbp-close">✕</button>
+      </div>
+    </div>
+    <div class="panel-body" id="gbp-body">
+      <div class="gbp-loading">Loading business data…</div>
+    </div>
+  </aside>
+
+  <script src="js/xlsx.min.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

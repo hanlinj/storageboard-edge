@@ -1,0 +1,50 @@
+Kanban
+
+Header
+
+Left - User can upload logo and set company name
+Right - switch between boards, Settings gear icon
+
+Settings Page - Set time zone, switch theme (light/Dark), set icons, set tags, tag color, set users, user color
+
+Kanban
+
+Set column name, choose icon for column (I.e. '👇 To Do', 'Due Today)
+Below last task (or below column title if empty) a + sign to add task
+
+Tasks (in Column) left side of task container should be task priority color
+
+Line #1
+Icon (chosen in create task)
+Title (Added in create task)
+Unit Number(I.e. #0506) - Right side of container.
+Number of notes (if there are new notes that have not been seen it should be a bright color, bold number, some sort of identifier)
+
+Line #2
+Tag (Added in create task}
+Due Date and alarm icon if alarm is set (both set it create task)
+User (From list - created in settings)
+
+Line #3 
+
+First line of task description/ first line of content from task (I.e.first check box of list, etc)
+Down arrow to expose rest of task details - Important - task content should be editable when exposed. the user should be able to modify content, check of checklist items, etc.) When check list item is complete it should strikethrough, and change color
+
+Lines #1, #2, and #3 are always shown in kanban column. User has option to expand to see remianing information
+
+Expanded task. All relevant information, Notes time stamped at the bottom with time, date, and user. Should also have an add note button (Very small 0 maybe plus sign)
+
+Create Task 
+
+Icon (Selected from list)
+Title
+Priority Color (Set by software (Urgent, High, med, low, Whenever)
+Unit Number
+Tag (Selected from list - Created in settings)
+Due Date
+Alarm Toggle
+Description - Rich text editor (Bold, checklists, etc) 
+User assigned to task- From list (I.e. Jed, Beth, Not Assigned)
+Notes - Each note should have own container withing the task container
+
+Board columns should be centered. no more than 5 columns
